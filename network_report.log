@@ -1,0 +1,109 @@
+[2026-01-18 04:53:03] /// NETWORK DIAGNOSTIC PROBE STARTED ///
+[2026-01-18 04:53:03] Targeting Bridge: 127.0.0.1:9090
+[2026-01-18 04:53:03] 
+[*] PROBE 1/3
+[2026-01-18 04:53:03]     Session ID: 0n501xl2
+[2026-01-18 04:53:03]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 04:53:03]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 04:53:03] 
+[*] PROBE 2/3
+[2026-01-18 04:53:03]     Session ID: 5o5bj1jv
+[2026-01-18 04:53:03]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 04:53:03]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 04:53:03] 
+[*] PROBE 3/3
+[2026-01-18 04:53:03]     Session ID: xwrq6twh
+[2026-01-18 04:53:04]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 04:53:04]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 04:53:04] /// NETWORK DIAGNOSTIC PROBE FINISHED ///
+
+[2026-01-18 05:12:40] /// NETWORK DIAGNOSTIC PROBE STARTED ///
+[2026-01-18 05:12:40] Targeting Bridge: 127.0.0.1:9090
+[2026-01-18 05:12:40] 
+[*] PROBE 1/3
+[2026-01-18 05:12:40]     Session ID: b5wudqkv
+[2026-01-18 05:12:40]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:12:40]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:12:40] 
+[*] PROBE 2/3
+[2026-01-18 05:12:40]     Session ID: yj03krw5
+[2026-01-18 05:12:40]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:12:40]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:12:40] 
+[*] PROBE 3/3
+[2026-01-18 05:12:40]     Session ID: j7ch7d83
+[2026-01-18 05:12:40]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:12:41]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:12:41] /// NETWORK DIAGNOSTIC PROBE FINISHED ///
+
+[2026-01-18 05:17:40] /// NETWORK DIAGNOSTIC PROBE STARTED ///
+[2026-01-18 05:17:40] Targeting Bridge: 127.0.0.1:9090
+[2026-01-18 05:17:40] 
+[*] PROBE 1/3
+[2026-01-18 05:17:40]     Session ID: xrj1s1p9
+[2026-01-18 05:17:40]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:17:40]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:17:40] 
+[*] PROBE 2/3
+[2026-01-18 05:17:40]     Session ID: f1tnx6m5
+[2026-01-18 05:17:40]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:17:40]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:17:40] 
+[*] PROBE 3/3
+[2026-01-18 05:17:40]     Session ID: zlt4knhh
+[2026-01-18 05:17:40]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:17:41]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:17:41] /// NETWORK DIAGNOSTIC PROBE FINISHED ///
+
+[2026-01-18 05:23:42] /// NETWORK DIAGNOSTIC PROBE STARTED ///
+[2026-01-18 05:23:42] Targeting Bridge: 127.0.0.1:9090
+[2026-01-18 05:23:42] 
+[*] PROBE 1/3
+[2026-01-18 05:23:42]     Session ID: 81gaxptl
+[2026-01-18 05:23:42]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:23:42]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:23:42] 
+[*] PROBE 2/3
+[2026-01-18 05:23:42]     Session ID: eczwbz79
+[2026-01-18 05:23:42]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:23:42]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:23:42] 
+[*] PROBE 3/3
+[2026-01-18 05:23:42]     Session ID: m26mqvo3
+[2026-01-18 05:23:42]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:23:42]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:23:42] /// NETWORK DIAGNOSTIC PROBE FINISHED ///
+
+[2026-01-18 05:26:27] /// NETWORK DIAGNOSTIC PROBE STARTED ///
+[2026-01-18 05:26:27] Targeting Bridge: 127.0.0.1:9090
+[2026-01-18 05:26:27] 
+[*] PROBE 1/3
+[2026-01-18 05:26:27]     Session ID: c7r3t3ui
+[2026-01-18 05:26:27]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:26:27]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:26:27] 
+[*] PROBE 2/3
+[2026-01-18 05:26:27]     Session ID: rwlzml8i
+[2026-01-18 05:26:27]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:26:27]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:26:27] 
+[*] PROBE 3/3
+[2026-01-18 05:26:27]     Session ID: lc7pkh45
+[2026-01-18 05:26:27]     [>] Sending Request to https://api.ipify.org?format=json...
+[2026-01-18 05:26:27]     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 407 Proxy Authentication Required')))
+[2026-01-18 05:26:27] /// NETWORK DIAGNOSTIC PROBE FINISHED ///
+
+2026-01-18 05:37:28.873075 /// NETWORK DIAGNOSTIC PROBE (TROJAN MODE) ///
+2026-01-18 05:37:28.873837 Targeting Bridge: 127.0.0.1:9090
+2026-01-18 05:37:28.874618 
+[*] PROBE 1/3
+2026-01-18 05:37:28.875041     Session ID: 5n736i50
+2026-01-18 05:37:30.227535     [!] CONNECTION FAILED: HTTPSConnectionPool(host='api.ipify.org', port=443): Max retries exceeded with url: /?format=json (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 502 Bad Gateway')))
+2026-01-18 05:37:30.228295 
+[*] PROBE 2/3
+2026-01-18 05:37:30.228792     Session ID: 6rsxolov
+2026-01-18 05:37:31.939021     [+] SUCCESS | IP: 98.16.237.26 | Latency: 1710ms
+2026-01-18 05:37:31.939574 
+[*] PROBE 3/3
+2026-01-18 05:37:31.940008     Session ID: fpo5gmpf
+2026-01-18 05:37:33.830188     [+] SUCCESS | IP: 76.38.15.38 | Latency: 1890ms
